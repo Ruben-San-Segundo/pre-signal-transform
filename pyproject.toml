@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pre-signal-transform"
+version = "2.0.0"
+description = "The Pre-Signal Transform: Physics-Guided Causal De-Dispersion and Quality-Gated Micro-Window Analysis for Speech, Gait, and Parkinson's Signals"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Rubén San-Segundo", email = "ruben.sansegundo@upm.es"},
+    {name = "Manuel Gil-Martín"},
+    {name = "Iván Martín-Fernández"},
+    {name = "Juan Manuel Montero Martínez"},
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.4.0",
+    "matplotlib>=3.8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["presignal*"]

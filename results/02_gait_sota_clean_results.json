@@ -1,0 +1,375 @@
+{
+  "published_sota": {
+    "wisdm19_walking_phone": {
+      "weiss_2019": {
+        "acc": 96.8,
+        "eer": 9.3
+      },
+      "gil_martin_2020": {
+        "acc": 99.35,
+        "acc_ci": 0.52,
+        "eer": 1.65,
+        "eer_ci": 0.24
+      }
+    },
+    "wisdm19_walking_watch": {
+      "weiss_2019": {
+        "acc": 78.9,
+        "eer": 16.1
+      },
+      "gil_martin_2020": {
+        "acc": 96.73,
+        "acc_ci": 1.15,
+        "eer": 2.31,
+        "eer_ci": 0.28
+      }
+    },
+    "wisdm19_walking_all": {
+      "weiss_2019": {
+        "acc": 97.4,
+        "eer": 7.9
+      },
+      "gil_martin_2020": {
+        "acc": 99.78,
+        "acc_ci": 0.3,
+        "eer": 0.88,
+        "eer_ci": 0.17
+      }
+    },
+    "wisdm19_jogging_phone": {
+      "weiss_2019": {
+        "acc": 96.0,
+        "eer": 10.3
+      },
+      "gil_martin_2020": {
+        "acc": 99.32,
+        "acc_ci": 0.53,
+        "eer": 1.05,
+        "eer_ci": 0.2
+      }
+    },
+    "wisdm19_jogging_watch": {
+      "weiss_2019": {
+        "acc": 82.1,
+        "eer": 15.1
+      },
+      "gil_martin_2020": {
+        "acc": 99.09,
+        "acc_ci": 0.61,
+        "eer": 1.37,
+        "eer_ci": 0.22
+      }
+    },
+    "wisdm19_jogging_all": {
+      "weiss_2019": {
+        "acc": 98.0,
+        "eer": 9.8
+      },
+      "gil_martin_2020": {
+        "acc": 99.66,
+        "acc_ci": 0.38,
+        "eer": 0.98,
+        "eer_ci": 0.19
+      }
+    },
+    "wisdm19_stairs_phone": {
+      "weiss_2019": {
+        "acc": 92.7,
+        "eer": 11.8
+      },
+      "gil_martin_2020": {
+        "acc": 97.56,
+        "acc_ci": 1.0,
+        "eer": 2.92,
+        "eer_ci": 0.31
+      }
+    },
+    "wisdm19_stairs_watch": {
+      "weiss_2019": {
+        "acc": 58.7,
+        "eer": 21.6
+      },
+      "gil_martin_2020": {
+        "acc": 88.44,
+        "acc_ci": 2.07,
+        "eer": 4.09,
+        "eer_ci": 0.37
+      }
+    },
+    "wisdm19_stairs_all": {
+      "weiss_2019": {
+        "acc": 95.1,
+        "eer": 13.5
+      },
+      "gil_martin_2020": {
+        "acc": 99.56,
+        "acc_ci": 0.43,
+        "eer": 1.36,
+        "eer_ci": 0.21
+      }
+    },
+    "uci_har_multigait": {
+      "san_segundo_2017": {
+        "acc": 82.3,
+        "eer": 6.1
+      }
+    }
+  },
+  "pure_presignal": {
+    "wisdm19_walking_phone": {
+      "n": 984,
+      "accuracy": 98.06910569105692,
+      "accuracy_ci95": 0.8598127499180994,
+      "accuracy_str": "98.07 \u00b1 0.86",
+      "macro_f1": 98.12080617502805,
+      "macro_f1_ci95": 0.8484472851766038,
+      "macro_f1_str": "98.12 \u00b1 0.85",
+      "eer": 1.6260162601626007,
+      "eer_ci95": 0.790243793635359,
+      "eer_str": "1.63 \u00b1 0.79",
+      "auc": 99.62516111441603,
+      "n_samples": 984,
+      "n_subjects": 51
+    },
+    "wisdm19_walking_watch": {
+      "n": 954,
+      "accuracy": 88.0503144654088,
+      "accuracy_ci95": 2.058380116340287,
+      "accuracy_str": "88.05 \u00b1 2.06",
+      "macro_f1": 87.94853274232833,
+      "macro_f1_ci95": 2.0659325859401174,
+      "macro_f1_str": "87.95 \u00b1 2.07",
+      "eer": 5.450733752620543,
+      "eer_ci95": 1.4405835454267788,
+      "eer_str": "5.45 \u00b1 1.44",
+      "auc": 98.5727555608296,
+      "n_samples": 954,
+      "n_subjects": 51
+    },
+    "wisdm19_walking_all": {
+      "n": 902,
+      "accuracy": 98.33702882483371,
+      "accuracy_ci95": 0.834552580766565,
+      "accuracy_str": "98.34 \u00b1 0.83",
+      "macro_f1": 98.33951179539415,
+      "macro_f1_ci95": 0.8339398438624397,
+      "macro_f1_str": "98.34 \u00b1 0.83",
+      "eer": 1.3303769401330379,
+      "eer_ci95": 0.7477077659291353,
+      "eer_str": "1.33 \u00b1 0.75",
+      "auc": 99.76885315214773,
+      "n_samples": 902,
+      "n_subjects": 51
+    },
+    "wisdm19_jogging_phone": {
+      "n": 967,
+      "accuracy": 98.86246122026887,
+      "accuracy_ci95": 0.6684080149904388,
+      "accuracy_str": "98.86 \u00b1 0.67",
+      "macro_f1": 98.8583702973746,
+      "macro_f1_ci95": 0.6695949775812498,
+      "macro_f1_str": "98.86 \u00b1 0.67",
+      "eer": 0.930713547052741,
+      "eer_ci95": 0.6052298920334352,
+      "eer_str": "0.93 \u00b1 0.61",
+      "auc": 99.5910995281376,
+      "n_samples": 967,
+      "n_subjects": 49
+    },
+    "wisdm19_jogging_watch": {
+      "n": 930,
+      "accuracy": 95.80645161290322,
+      "accuracy_ci95": 1.2882578694068543,
+      "accuracy_str": "95.81 \u00b1 1.29",
+      "macro_f1": 95.7333902882958,
+      "macro_f1_ci95": 1.2989360659293119,
+      "macro_f1_str": "95.73 \u00b1 1.30",
+      "eer": 2.237217467632214,
+      "eer_ci95": 0.9505073398369703,
+      "eer_str": "2.24 \u00b1 0.95",
+      "auc": 99.6990379918877,
+      "n_samples": 930,
+      "n_subjects": 50
+    },
+    "wisdm19_jogging_all": {
+      "n": 866,
+      "accuracy": 98.96073903002309,
+      "accuracy_ci95": 0.6754464119653047,
+      "accuracy_str": "98.96 \u00b1 0.68",
+      "macro_f1": 98.9713779509698,
+      "macro_f1_ci95": 0.6720163639564696,
+      "macro_f1_str": "98.97 \u00b1 0.67",
+      "eer": 0.808314087759818,
+      "eer_ci95": 0.5963824231571426,
+      "eer_str": "0.81 \u00b1 0.60",
+      "auc": 99.74070978830758,
+      "n_samples": 866,
+      "n_subjects": 49
+    },
+    "wisdm19_stairs_phone": {
+      "n": 953,
+      "accuracy": 96.95697796432319,
+      "accuracy_ci95": 1.0905653751485682,
+      "accuracy_str": "96.96 \u00b1 1.09",
+      "macro_f1": 96.86990715724575,
+      "macro_f1_ci95": 1.105560904526856,
+      "macro_f1_str": "96.87 \u00b1 1.11",
+      "eer": 1.4497719339572137,
+      "eer_ci95": 0.7589065162937398,
+      "eer_str": "1.45 \u00b1 0.76",
+      "auc": 99.79949324349755,
+      "n_samples": 953,
+      "n_subjects": 50
+    },
+    "wisdm19_stairs_watch": {
+      "n": 896,
+      "accuracy": 77.56696428571429,
+      "accuracy_ci95": 2.731394860378261,
+      "accuracy_str": "77.57 \u00b1 2.73",
+      "macro_f1": 77.61086869374262,
+      "macro_f1_ci95": 2.729492846624804,
+      "macro_f1_str": "77.61 \u00b1 2.73",
+      "eer": 8.73266527355623,
+      "eer_ci95": 1.8485583234288527,
+      "eer_str": "8.73 \u00b1 1.85",
+      "auc": 97.35725724174311,
+      "n_samples": 896,
+      "n_subjects": 48
+    },
+    "wisdm19_stairs_all": {
+      "n": 851,
+      "accuracy": 98.58989424206815,
+      "accuracy_ci95": 0.7921972576399701,
+      "accuracy_str": "98.59 \u00b1 0.79",
+      "macro_f1": 98.58523928115423,
+      "macro_f1_ci95": 0.7934850255347606,
+      "macro_f1_str": "98.59 \u00b1 0.79",
+      "eer": 1.0575793184488853,
+      "eer_ci95": 0.6872884280371522,
+      "eer_str": "1.06 \u00b1 0.69",
+      "auc": 99.89737479429643,
+      "n_samples": 851,
+      "n_subjects": 48
+    },
+    "wisdm19_multigait_phone": {
+      "n": 2904,
+      "accuracy": 97.62396694214877,
+      "accuracy_ci95": 0.5539393668703249,
+      "accuracy_str": "97.62 \u00b1 0.55",
+      "macro_f1": 97.57146873511351,
+      "macro_f1_ci95": 0.5598749491842921,
+      "macro_f1_str": "97.57 \u00b1 0.56",
+      "eer": 1.480716253443526,
+      "eer_ci95": 0.43929302734767595,
+      "eer_str": "1.48 \u00b1 0.44",
+      "auc": 99.71851331686511,
+      "n_samples": 2904,
+      "n_subjects": 51
+    },
+    "wisdm19_multigait_watch": {
+      "n": 2780,
+      "accuracy": 83.56115107913669,
+      "accuracy_ci95": 1.3777536885924524,
+      "accuracy_str": "83.56 \u00b1 1.38",
+      "macro_f1": 83.41275462006156,
+      "macro_f1_ci95": 1.3827288995373974,
+      "macro_f1_str": "83.41 \u00b1 1.38",
+      "eer": 5.971223021582736,
+      "eer_ci95": 0.8808373326602006,
+      "eer_str": "5.97 \u00b1 0.88",
+      "auc": 98.50026887842243,
+      "n_samples": 2780,
+      "n_subjects": 51
+    },
+    "uci_har_walking": {
+      "n": 1722,
+      "accuracy": 99.36120789779326,
+      "accuracy_ci95": 0.3762943504537164,
+      "accuracy_str": "99.36 \u00b1 0.38",
+      "macro_f1": 99.33258201554463,
+      "macro_f1_ci95": 0.3845778902454293,
+      "macro_f1_str": "99.33 \u00b1 0.38",
+      "eer": 0.6387921022067337,
+      "eer_ci95": 0.3762943504537157,
+      "eer_str": "0.64 \u00b1 0.38",
+      "auc": 99.94533174678995,
+      "n_samples": 1722,
+      "n_subjects": 30
+    },
+    "uci_har_multigait": {
+      "n": 4672,
+      "accuracy": 95.37671232876713,
+      "accuracy_ci95": 0.60214528060146,
+      "accuracy_str": "95.38 \u00b1 0.60",
+      "macro_f1": 95.27875400709587,
+      "macro_f1_ci95": 0.6081784164452941,
+      "macro_f1_str": "95.28 \u00b1 0.61",
+      "eer": 2.504280821917806,
+      "eer_ci95": 0.4480628549029981,
+      "eer_str": "2.50 \u00b1 0.45",
+      "auc": 99.69034720407933,
+      "n_samples": 4672,
+      "n_subjects": 30
+    },
+    "motionsense_walking": {
+      "n": 1311,
+      "accuracy": 98.4744469870328,
+      "accuracy_ci95": 0.6634835394294726,
+      "accuracy_str": "98.47 \u00b1 0.66",
+      "macro_f1": 98.53879519793846,
+      "macro_f1_ci95": 0.6495519560028616,
+      "macro_f1_str": "98.54 \u00b1 0.65",
+      "eer": 1.4492753623188384,
+      "eer_ci95": 0.6469341709831048,
+      "eer_str": "1.45 \u00b1 0.65",
+      "auc": 99.49169482271485,
+      "n_samples": 1311,
+      "n_subjects": 24
+    },
+    "motionsense_multigait": {
+      "n": 2863,
+      "accuracy": 97.55501222493888,
+      "accuracy_ci95": 0.5657291242379392,
+      "accuracy_str": "97.56 \u00b1 0.57",
+      "macro_f1": 97.52188762396706,
+      "macro_f1_ci95": 0.5694517672448751,
+      "macro_f1_str": "97.52 \u00b1 0.57",
+      "eer": 1.7813482361159636,
+      "eer_ci95": 0.48452567533437674,
+      "eer_str": "1.78 \u00b1 0.48",
+      "auc": 99.70104392193515,
+      "n_samples": 2863,
+      "n_subjects": 24
+    },
+    "har70_gait": {
+      "n": 2091,
+      "accuracy": 94.97847919655668,
+      "accuracy_ci95": 0.9360720841106944,
+      "accuracy_str": "94.98 \u00b1 0.94",
+      "macro_f1": 95.0184399134774,
+      "macro_f1_ci95": 0.9325361777224986,
+      "macro_f1_str": "95.02 \u00b1 0.93",
+      "eer": 4.533434607702477,
+      "eer_ci95": 0.8916992099900429,
+      "eer_str": "4.53 \u00b1 0.89",
+      "auc": 98.38006752082038,
+      "n_samples": 2091,
+      "n_subjects": 18
+    },
+    "harth_gait": {
+      "n": 1970,
+      "accuracy": 95.63451776649747,
+      "accuracy_ci95": 0.9022905460289887,
+      "accuracy_str": "95.63 \u00b1 0.90",
+      "macro_f1": 93.29785715726948,
+      "macro_f1_ci95": 1.1042454861984254,
+      "macro_f1_str": "93.30 \u00b1 1.10",
+      "eer": 2.9949238578680175,
+      "eer_ci95": 0.7526846884667185,
+      "eer_str": "2.99 \u00b1 0.75",
+      "auc": 99.17617691772527,
+      "n_samples": 1970,
+      "n_subjects": 21
+    }
+  }
+}

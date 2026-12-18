@@ -1,0 +1,56 @@
+{
+  "speech_fornorm_4k2k": {
+    "Global_14": {
+      "eer": 34.9,
+      "auc": 68.63
+    },
+    "MicroWin_43": {
+      "eer": 20.4,
+      "auc": 86.75
+    },
+    "NoPhase_44": {
+      "eer": 15.75,
+      "auc": 92.09
+    },
+    "Full_57": {
+      "eer": 15.65,
+      "auc": 92.23
+    }
+  },
+  "parkinson_daphnet_loso": {
+    "Global_14": {
+      "eer": 16.98,
+      "auc": 89.3
+    },
+    "MicroWin_43": {
+      "eer": 21.58,
+      "auc": 86.51
+    },
+    "NoPhase_44": {
+      "eer": 18.03,
+      "auc": 89.16
+    },
+    "Full_57": {
+      "eer": 18.02,
+      "auc": 89.18
+    }
+  },
+  "gait_wisdm_watch": {
+    "Global_14": {
+      "acc": 95.07,
+      "eer_macro": 2.08
+    },
+    "MicroWin_43": {
+      "acc": 88.47,
+      "eer_macro": 3.75
+    },
+    "NoPhase_44": {
+      "acc": 95.07,
+      "eer_macro": 2.3
+    },
+    "Full_57": {
+      "acc": 94.76,
+      "eer_macro": 2.18
+    }
+  }
+}
